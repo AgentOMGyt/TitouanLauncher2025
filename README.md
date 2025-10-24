@@ -35,7 +35,7 @@ cd minecraft-fabric-launcher-web
 ```bash
 pip install flask requests pillow minecraft-launcher-lib
 ```
-Utilisation
+## Utilisation
 
 1. Lancez le script Python :
 ```bash
@@ -61,7 +61,7 @@ automobility.jar → Mod Automobility compatible avec Fabric 1.21.1
 
 Ces fichiers sont stockés dans le dossier mods de votre installation Minecraft.
 
-Personnalisation
+## Personnalisation
 
 Modifiez FABRIC_VERSION dans launcher.py pour changer la version de Fabric.
 
