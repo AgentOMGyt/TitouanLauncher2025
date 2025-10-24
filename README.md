@@ -52,3 +52,22 @@ http://localhost:8081
 Cliquez sur Connexion Microsoft pour vous connecter.
 
 Cliquez sur ▶ Jouer (Fabric + Mods) pour lancer Minecraft.
+
+Fichiers téléchargés
+
+fabric-api.jar → Fabric API compatible avec Minecraft 1.21.1
+
+automobility.jar → Mod Automobility compatible avec Fabric 1.21.1
+
+Ces fichiers sont stockés dans le dossier mods de votre installation Minecraft.
+
+Personnalisation
+
+Modifiez FABRIC_VERSION dans launcher.py pour changer la version de Fabric.
+
+Modifiez les URL MOD_AUTOMOBILITY_URL et FABRIC_API_URL pour utiliser d’autres versions des mods.
+
+Licence
+
+Ce projet est libre d’utilisation et modification.
+Il est fourni tel quel sans garantie.
